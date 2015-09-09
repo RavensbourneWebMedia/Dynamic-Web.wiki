@@ -1,0 +1,1 @@
+**Dynamic Web** is about mashing up Web technologies to make interactive tools (aka *apps*) that span from useful to critical.
